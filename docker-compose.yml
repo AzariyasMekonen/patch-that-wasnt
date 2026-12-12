@@ -1,0 +1,9 @@
+services:
+  patch-that-wasnt:
+    build: .
+    image: black-october/patch-that-wasnt:1.0.0
+    environment:
+      FLAG: ${FLAG:-AdwaCTF{patch-that-wasnt_local_dev_placeholder}}
+      OUTPUT_FILENAME: ${OUTPUT_FILENAME:-patch-that-wasnt.zip}
+    volumes:
+      - ./out:/output
